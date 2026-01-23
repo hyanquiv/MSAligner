@@ -1,18 +1,18 @@
-﻿# 🧬 Alineador Múltiple de Secuencias (MSA)
+﻿# Alineador Múltiple de Secuencias (MSA)
 
 Implementación en C++ de un alineador múltiple de secuencias que utiliza algoritmo progresivo con árbol guía UPGMA.
 
-## 🎯 Características
+## Características
 
-- ✅ Lectura de archivos FASTA estándar  
-- ✅ Algoritmo UPGMA para construcción del árbol guía  
-- ✅ Alineamiento progresivo con programación dinámica  
-- ✅ Soporte para secuencias de ADN y proteínas  
-- ✅ Estadísticas detalladas del alineamiento  
-- ✅ Interfaz de línea de comandos simple  
-- ✅ Código modular y bien documentado  
+-  Lectura de archivos FASTA estándar  
+-  Algoritmo UPGMA para construcción del árbol guía  
+-  Alineamiento progresivo con programación dinámica  
+-  Soporte para secuencias de ADN y proteínas  
+- Estadísticas detalladas del alineamiento  
+- Interfaz de línea de comandos simple  
+- Código modular y bien documentado  
 
-## 🏗️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 MSAAligner/
@@ -26,7 +26,7 @@ MSAAligner/
 └── build/                 # Directorio de compilación (generado)
 ```
 
-## 🛠️ Compilación
+## Compilación
 
 ### Requisitos
 
@@ -37,7 +37,7 @@ MSAAligner/
 
 ### Pasos de compilación
 
-#### 🪟 En Windows con Visual Studio Community 2022 (MSVC)
+#### En Windows con Visual Studio Community 2022 (MSVC)
 
 1. Abre la terminal "x64 Native Tools Command Prompt for VS 2022"
 2. Clona el repositorio y crea un directorio de compilación:
@@ -63,7 +63,7 @@ cmake --build . --config Release
 
 Esto generará el ejecutable `alineador.exe` en el subdirectorio `Release`.
 
-#### 🐧 En Linux/macOS con g++
+#### En Linux/macOS con g++
 
 ```bash
 # Compilación directa sin CMake (requiere g++)
@@ -79,7 +79,7 @@ cmake ..
 make
 ```
 
-## 🚀 Uso
+## Uso
 
 ### Sintaxis básica
 
@@ -115,7 +115,7 @@ ATCGAACGATCG
 ATCGATCGAACG
 ```
 
-## 🔬 Algoritmo
+## Algoritmo
 
 El alineador implementa un enfoque progresivo en tres pasos:
 
@@ -123,7 +123,7 @@ El alineador implementa un enfoque progresivo en tres pasos:
 2. **Árbol Guía (UPGMA)**  
 3. **Alineamiento Progresivo (Needleman-Wunsch)**  
 
-## 📊 Parámetros de Alineamiento
+## Parámetros de Alineamiento
 
 | Parámetro         | Valor | Descripción                         |
 |------------------|-------|-------------------------------------|
@@ -132,7 +132,7 @@ El alineador implementa un enfoque progresivo en tres pasos:
 | Gap Penalty      | -2    | Penalización por abrir un gap       |
 | Gap Extension    | -1    | Penalización por extender un gap    |
 
-## 📈 Estadísticas de Salida
+## Estadísticas de Salida
 
 - Tiempo de ejecución total  
 - Número de secuencias procesadas  
@@ -141,11 +141,11 @@ El alineador implementa un enfoque progresivo en tres pasos:
 - Porcentaje de gaps  
 - Representación del árbol guía  
 
-## 🔧 Personalización
+## Personalización
 
 Puedes modificar parámetros de puntuación en `alignment.cpp`, y cambiar el alfabeto (ADN o proteínas) en `alignment.h`.
 
-## 🧪 Casos de Prueba
+## Casos de Prueba
 
 Crea un archivo `test.fasta` con varias secuencias, luego ejecuta:
 
@@ -153,14 +153,14 @@ Crea un archivo `test.fasta` con varias secuencias, luego ejecuta:
 ./alineador test.fasta result.fasta
 ```
 
-## ⚠️ Limitaciones
+## Limitaciones
 
 - Alto costo computacional para muchos datos  
 - Uso de memoria elevado (sin optimizaciones avanzadas)  
 - Modelo de penalización lineal  
 - No considera estructura secundaria  
 
-## 🔮 Mejoras Futuras
+## Mejoras Futuras
 
 - [ ] Integración de algoritmos más avanzados (T-Coffee, MUSCLE)  
 - [ ] Soporte para modelos HMM  
@@ -169,11 +169,11 @@ Crea un archivo `test.fasta` con varias secuencias, luego ejecuta:
 - [ ] Exportación en múltiples formatos (Clustal, Phylip)  
 - [ ] Alineamiento en streaming para secuencias largas  
 
-## 📝 Licencia
+## Licencia
 
 Este proyecto está bajo licencia MIT. Ver archivo LICENSE.
 
-## 🤝 Contribuciones
+## Contribuciones
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -183,10 +183,10 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a tu rama  
 5. Abre un Pull Request  
 
-## 📞 Contacto
+## Contacto
 
 Para dudas, sugerencias o errores, abre un *issue* en el repositorio.
 
 ---
 
-**¡Gracias por usar el Alineador Múltiple de Secuencias!** 🧬✨
+**¡Gracias por usar el Alineador Múltiple de Secuencias!**
